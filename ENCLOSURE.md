@@ -1,5 +1,5 @@
 # Starbie Enclosure
-This is the 3D enclosure for the degital pet, starbie. I designed it with OnShape. Check here for the [3D_Model/Starbie](3D_Model/Starbie)
+This is the 3D enclosure for the degital pet, starbie. I designed it with OnShape. Check here for the CAD files [3D_Model/Starbie](3D_Model/Starbie).
 
 ## Design Features
 1. It has a cut out for the screen, buttons and USB connector. 
