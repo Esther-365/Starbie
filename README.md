@@ -3,7 +3,7 @@ The Pet Starbie is a small electronic pet I'm designing the idea is from the Tam
 I used the Starbie project by [SharKingStudios as my starting point](https://github.com/SharKingStudios/Starbie/blob/main/Week%201%20Guide.md), but I added a few features of my own. I designed the circuit and PCB using KiCad. The controller I used is the XIAO ESP32-C3, and I'm using Arduino IDE to work on the firmware. I designed a custom copper electrode for the touch sensor and added voltage dividers for battery monitoring and USB detection.
 
 # Enclosure 
-Enclosure [README](Enclosure.md)
+Enclosure [README](ENCLOSURE.md)
 
 Onshape enclosure link [here](https://cad.onshape.com/documents/30b1cbdd64f530785b53ed5e/w/46caed9ad191264a28cf3bcb/e/df15983b73c9392080d00bbe?renderMode=0&uiState=6afbda0083420085744e2e7f) 
 
