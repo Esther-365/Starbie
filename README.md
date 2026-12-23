@@ -25,11 +25,11 @@ Onshape enclosure link [here](https://cad.onshape.com/documents/30b1cbdd64f53078
 •	USB power detection so the pet can have a different expression when plugged in.
 
 
-# 3D View of PCB
-![3D View](Image/Starbie_3D_View.png)
+## 3D View of PCB
+<img src= "Image/Starbie_3D_View.png" width ="500">
 
-# PCB Enclosure
-![Enclosure](Image/Enclosure.png) 
+## PCB Enclosure
+<img src="Image/Enclosure.png" width="500">
 
 ## Controls
 
@@ -43,7 +43,6 @@ Onshape enclosure link [here](https://cad.onshape.com/documents/30b1cbdd64f53078
 | USB-detect | Shows a happy face when plugged in |
 
 
-# BOM Table
 ## Bill of Materials (BOM)
 
 | Part | Qty | Unit Price ($) | Vendor |
