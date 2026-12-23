@@ -1,5 +1,4 @@
-# my-first-hardware-project
-**Pet Starbie** 
+# Starbie
 The Pet Starbie is a small electronic pet I'm designing the idea is from the Tamagotchi device.
 I used the Starbie project by [SharKingStudios as my starting point](https://github.com/SharKingStudios/Starbie/blob/main/Week%201%20Guide.md), but I added a few features of my own. I designed the circuit and PCB using KiCad. The controller I used is the XIAO ESP32-C3, and I'm using Arduino IDE to work on the firmware. I designed a custom copper electrode for the touch sensor and added voltage dividers for battery monitoring and USB detection.
 
