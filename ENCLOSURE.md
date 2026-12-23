@@ -3,7 +3,7 @@ This is the 3D enclosure for the degital pet, starbie. I designed it with OnShap
 
 ## Design Features
 1. It has a cut out for the screen, buttons and USB connector. 
-2. Separate top and buttom case.
+2. Separate top and bottom case.
 3. Screw holes for securing PCB and enclosure.
 4. Houses and protects the PCB.
 
