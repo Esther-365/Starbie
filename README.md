@@ -43,7 +43,7 @@ Onshape enclosure link [here](https://cad.onshape.com/documents/30b1cbdd64f53078
 | USB-detect | Shows a happy face when plugged in |
 
 
-## Bill of Materials (BOM)
+## PCB Bill of Materials (BOM)
 
 | Part | Qty | Unit Price ($) | Vendor |
 |---|---:|---:|---|
